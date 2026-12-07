@@ -132,26 +132,31 @@ body {
     color: white;
 }
 
-/* Parte azul */
+/* Painel azul com ilustração */
 .ilustracao {
     width: 50%;
     background-color: #293b9b;
-    color: white;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    text-align: center;
-    padding: 30px;
+    padding: 100px 35px 65px;
 }
 
-.ilustracao h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+/* Imagem do estudante */
+.imagem-estudante {
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    object-fit: contain;
 }
 
-.ilustracao p {
-    font-size: 15px;
+/* Logotipo do Trilhas */
+.logo-trilhas {
+    width: 180px;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
 }
 
 /* Adaptação para celulares */
@@ -170,6 +175,16 @@ body {
     }
 
     .ilustracao {
-        min-height: 200px;
+        min-height: 300px;
+        padding: 30px 25px;
+        gap: 25px;
+    }
+
+    .imagem-estudante {
+        max-width: 260px;
+    }
+
+    .logo-trilhas {
+        width: 150px;
     }
 }
