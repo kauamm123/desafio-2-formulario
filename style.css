@@ -1,0 +1,175 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1f2022;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Área principal */
+.container {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Parte do formulário */
+.formulario {
+    width: 50%;
+    padding: 45px;
+}
+
+.formulario h1 {
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.formulario > p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+
+.formulario h2 {
+    font-size: 15px;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* Campos */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-size: 12px;
+    color: #333;
+    margin-bottom: 7px;
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #d5d5d5;
+    border-radius: 5px;
+    padding: 0 12px;
+    font-size: 13px;
+    background-color: white;
+    outline: none;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: #293b9b;
+}
+
+/* Mensagens de erro */
+.erro {
+    color: #a34b4b;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Termos e condições */
+.termos {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+.termos input {
+    margin-top: 3px;
+}
+
+.termos label {
+    font-size: 12px;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* Botões */
+.botoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.botoes button {
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    border: 1px solid #c65a3c;
+}
+
+.botoes button:first-child {
+    background-color: white;
+    color: #a34b36;
+}
+
+.botoes button:last-child {
+    background-color: #c95032;
+    color: white;
+}
+
+/* Parte azul */
+.ilustracao {
+    width: 50%;
+    background-color: #293b9b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.ilustracao h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.ilustracao p {
+    font-size: 15px;
+}
+
+/* Adaptação para celulares */
+@media (max-width: 750px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .formulario,
+    .ilustracao {
+        width: 100%;
+    }
+
+    .formulario {
+        padding: 25px;
+    }
+
+    .ilustracao {
+        min-height: 200px;
+    }
+}
